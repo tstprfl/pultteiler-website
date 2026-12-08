@@ -36,7 +36,7 @@ export const PARTS = [
   { id: "platte-a", name: "Teilerplatte A Gelb, 50×30 cm", short: "Platte A gelb klein", desc: "Einzelne Ersatzplatte, bis 5. Schulstufe. Aus hochwertigem Kunststoff.", priceAT: 9.30, priceCH: 8.40, perPackage: 12, tag: "Ersatzteil", color: "#C08B2D", img: "/images/pultteiler_gelb.png" },
   { id: "platte-b-gelb", name: "Teilerplatte B Gelb, 50×40 cm", short: "Platte B gelb groß", desc: "Einzelne Ersatzplatte, ab 5. Schulstufe. Aus hochwertigem Kunststoff.", priceAT: 10.30, priceCH: 9.30, perPackage: 12, tag: "Ersatzteil", color: "#C08B2D", img: "/images/pultteiler_gelb.png" },
   { id: "platte-b-grau", name: "Teilerplatte B Grau, 50×40 cm", short: "Platte B grau groß", desc: "Einzelne Ersatzplatte, ab 5. Schulstufe. Aus hochwertigem Kunststoff.", priceAT: 10.30, priceCH: 9.30, perPackage: 12, tag: "Ersatzteil", color: "#777", img: "/images/pultteiler_grau.png" },
-  { id: "koffer-leer", name: "Koffer ohne Inhalt", short: "Holzkoffer leer", desc: "Leerer Holzkoffer als Ersatz. Material: Holz.", priceAT: 45.20, priceCH: 41.00, perPackage: 1, tag: "Ersatzteil", color: "#C08B2D", img: "/images/koffer-leer.png" },
+  { id: "koffer-leer", name: "Koffer ohne Inhalt", short: "Holzkoffer leer", desc: "Leerer Holzkoffer als Ersatz. Material: Holz.", priceAT: 50.20, priceCH: 46.00, perPackage: 1, tag: "Ersatzteil", color: "#C08B2D", img: "/images/koffer-leer.png" },
 ];
 
 export const GALLERY = [

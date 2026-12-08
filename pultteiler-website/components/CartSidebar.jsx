@@ -103,6 +103,8 @@ export default function CartSidebar({ onClose }) {
       bestellung: bestellungText,
       versand: shippingText,
       gesamt: fmt(grandTotal),
+      // Beschriftung des Gesamtbetrags im EmailJS-Template Order Confirmation ({{gesamt_label}}): Schweiz steuerfrei, daher netto
+      gesamt_label: region === "CH" ? "Gesamtbetrag netto" : "Gesamtbetrag (inkl. MwSt)",
       adresse: adresseText,
       telefon: formValues["Telefon"] || "–",
       uid: formValues["UID-Nummer"] || "–",
